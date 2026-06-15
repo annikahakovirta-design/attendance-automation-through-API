@@ -1,0 +1,17 @@
+# Credentials — never commit these
+config.py
+
+# Generated output files
+MSX_Junior_Attendance.xlsx
+attendance_log.txt
+
+# Temp base64 files from Drive upload
+b64_*.txt
+xlsx_b64.txt
+
+# macOS junk
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc

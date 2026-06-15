@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.msx.junior-attendance</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/annikahakovirta/Documents/Claude/Projects/MSX Summer 26 Streamlined/run_attendance.sh</string>
+    </array>
+
+    <!-- Every Monday at 8:00 AM -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Weekday</key>
+        <integer>1</integer>
+        <key>Hour</key>
+        <integer>8</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/annikahakovirta/Documents/Claude/Projects/MSX Summer 26 Streamlined/attendance_log.txt</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/annikahakovirta/Documents/Claude/Projects/MSX Summer 26 Streamlined/attendance_log.txt</string>
+
+    <!-- Run if Mac was asleep at scheduled time -->
+    <key>RunAtLoad</key>
+    <false/>
+</dict>
+</plist>
